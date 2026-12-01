@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Made Destek</title>
+<meta name="description" content="Made: İngilizce öğren uygulaması için destek ve sık sorulan sorular / Support for Made.">
+<style>
+  :root {
+    --bg: #faf8ff; --paper: #ffffff; --ink: #1f1a2e; --muted: #625a78;
+    --accent: #6d4bd8; --line: #e6e0f5;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #14111d; --paper: #1d1929; --ink: #eeeaf7; --muted: #a79fbd;
+            --accent: #b39cff; --line: #2f2940; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 40px 16px 64px; }
+  .card { background: var(--paper); border: 1px solid var(--line);
+          border-radius: 20px; padding: 28px 24px; margin-bottom: 24px; }
+  h1 { font-size: 28px; margin: 0 0 4px; }
+  h2 { font-size: 19px; margin: 28px 0 6px; color: var(--accent); }
+  .meta { color: var(--muted); font-size: 14px; margin: 0; }
+  .lang { display: flex; gap: 8px; margin-bottom: 20px; }
+  .lang a { color: var(--accent); text-decoration: none; font-weight: 600;
+            border: 1px solid var(--line); border-radius: 999px; padding: 4px 14px; }
+  a { color: var(--accent); }
+  ul { padding-left: 20px; }
+</style>
+</head>
+<body>
+<main>
+  <nav class="lang"><a href="#tr">Türkçe</a><a href="#en">English</a></nav>
+
+  <section class="card" id="tr">
+    <h1>Destek</h1>
+    <p class="meta">Made: İngilizce Öğren &amp; Konuş</p>
+
+    <p>Bir sorun mu var, bir önerin mi? Bize yaz: <a href="mailto:rahatollapp@hotmail.com">rahatollapp@hotmail.com</a>. Genellikle birkaç gün içinde cevap veririz.</p>
+    <p>Derste bir hata gördüysen, ekranın üstündeki bayrağa dokunarak uygulamanın içinden de bildirebilirsin.</p>
+
+    <h2>Premium'um görünmüyor</h2>
+    <p>Premium ekranında “Satın alımı geri yükle”ye dokun. Satın alırken kullandığın Apple ya da Google hesabıyla giriş yapmış olman yeterli.</p>
+
+    <h2>Aboneliğimi nasıl iptal ederim?</h2>
+    <ul>
+      <li><strong>iPhone:</strong> Ayarlar → adın → Abonelikler → Made.</li>
+      <li><strong>Android:</strong> Google Play → profil → Ödemeler ve abonelikler → Abonelikler → Made.</li>
+    </ul>
+    <p>İptal, o dönemin sonunda geçerli olur. İade talepleri Apple ya da Google’a iletilir.</p>
+
+    <h2>Hesap açmam gerekiyor mu?</h2>
+    <p>Hayır. İlerlemen yalnızca kendi telefonunda saklanır. Bu yüzden uygulamayı silersen ilerlemen de silinir.</p>
+
+    <h2>İnternetsiz çalışır mı?</h2>
+    <p>Evet, dersler internetsiz çalışır. Üst seviyelerin sesleri bir kez indirilir, sonra onlar da internetsiz çalışır.</p>
+
+    <p><a href="./">Gizlilik politikası</a> · <a href="kullanim-sartlari.html">Kullanım şartları</a></p>
+  </section>
+
+  <section class="card" id="en">
+    <h1>Support</h1>
+    <p class="meta">Made: an English course for Turkish speakers</p>
+
+    <p>Questions or problems? Write to us: <a href="mailto:rahatollapp@hotmail.com">rahatollapp@hotmail.com</a>. We usually reply within a few days.</p>
+
+    <h2>My Premium is missing</h2>
+    <p>On the Premium screen, tap “Satın alımı geri yükle” (Restore purchase) while signed in with the Apple or Google account you bought with.</p>
+
+    <h2>How do I cancel?</h2>
+    <ul>
+      <li><strong>iPhone:</strong> Settings → your name → Subscriptions → Made.</li>
+      <li><strong>Android:</strong> Google Play → profile → Payments &amp; subscriptions → Subscriptions → Made.</li>
+    </ul>
+
+    <h2>Do I need an account?</h2>
+    <p>No. Your progress is stored only on your phone, so deleting the app also deletes your progress.</p>
+
+    <p><a href="./">Privacy policy</a> · <a href="kullanim-sartlari.html">Terms of use</a></p>
+  </section>
+</main>
+</body>
+</html>
